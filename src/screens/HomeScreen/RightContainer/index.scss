@@ -1,0 +1,86 @@
+.right-container{
+    height: 100vh;
+    overflow: scroll;
+    padding: 20px;
+    .material-symbols-outlined{
+        cursor: pointer;
+    }
+    .header{
+        display: flex;
+        justify-content: space-between;
+        padding: 10px 0;
+        border-bottom: 1px solid black;
+        .add-folder{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: none;
+            background-color: white;
+            cursor: pointer;
+        }
+        .title{
+            font-weight: 700;
+            font-size: 30px;
+            span{
+                font-weight: 500;
+            }
+        }
+    }
+    .folder-container{
+        .folder-header{
+            display: flex;
+        justify-content: space-between;
+        padding: 20px 0;
+        border-bottom: 1px solid black;
+        .folder-header-item{
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            button{
+                background-color: white;
+                align-items: center;
+                border: none;
+                display: flex;
+
+            }
+        }
+        }
+        .card-container{
+            padding:20px ;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            
+            justify-content: space-between;
+            .card{
+                display: flex;
+                width: 40%;
+                gap: 10px;
+                border-radius: 10px;
+                box-shadow: 2px 2px 5px gray;
+                cursor: pointer;
+                justify-content: space-between;
+                align-items: center;
+                padding:12px ;
+                transition-duration: 0.5px;
+                .title-container{
+                    display: flex;
+                    flex-direction: column;
+                }
+                .material-symbols-outlined{
+                    cursor: pointer;
+                }
+                img{
+                    width: 50px;
+                }
+            }
+            .card:hover{
+                box-shadow: 2px 2px 15px gray;
+                outline: 4px solid white;
+                width: 45%;
+                height:20% ;
+            }
+        }
+    }
+
+}

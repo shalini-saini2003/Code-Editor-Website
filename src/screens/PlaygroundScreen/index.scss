@@ -1,0 +1,62 @@
+.playground-container{
+    height: 100vh;
+    color: white;
+   display: flex;
+   flex-direction: column;
+   .icon-container{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    padding: 4px;
+    background-color:  #313131;
+    color: white;
+    
+}
+   .content-container{
+  
+    flex-grow: 1;
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    background-color: #1a1a1a;
+   gap:20px ;
+   padding: 5px;
+   }
+    .logo{
+        height: 100px;
+        border-radius: 50%;
+    }
+    .header-container{
+        display: flex;
+        justify-content: center;
+        background-color:#2e3a38;
+        padding: 2px;
+        
+    }
+    .input-output-container{
+        display: flex;
+        flex-direction: column;
+        .input-header{
+            padding: 10px;
+            display: flex;
+            justify-content:space-between ;
+            background-color:  #313131;
+        }
+        textarea{
+            flex-grow: 1;
+            border: none;
+            resize: none;
+            padding: 10px;
+            font-size: 20px;
+        }
+        textarea:focus{
+            outline: none;
+        }
+        button{
+            border: none;
+        }
+    }
+    .editor-container{
+     
+        grid-row: 1/3;
+    }
+}
